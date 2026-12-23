@@ -22,7 +22,7 @@ public class UpdateInfo
 public class UpdateService
 {
     private const string LatestReleaseApiUrl =
-        "https://api.github.com/repos/DK-SIVA/ClipConvert/releases/latest";
+        "https://api.github.com/repos/DeKode85/ClipConvert/releases/latest";
 
     private static readonly HttpClient Http = CreateHttpClient();
 

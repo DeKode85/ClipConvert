@@ -76,7 +76,7 @@ the app. The automatic check can be disabled by setting `"CheckForUpdates": fals
 
 ```bash
 # Clone
-git clone https://github.com/DK-SIVA/ClipConvert.git
+git clone https://github.com/DeKode85/ClipConvert.git
 cd ClipConvert
 
 # Build
